@@ -16,7 +16,7 @@
 | Project | What it does |
 |---|---|
 | 🏥 [**Hospital Readmission Analytics**](https://github.com/priyadharshinidhanasekar03/hospital-readmission-analytics) · [Demo](https://care-return-radar.lovable.app) | Found that 4.5% of patients drive 50% of readmissions |
-| 🎬 [**Martini**](https://github.com/priyadharshinidhanasekar03/Martini) | Digs up hidden-gem movies with Claude and Gemini |
+| 🎬 [**Martini**](https://github.com/priyadharshinidhanasekar03/Martini) · [Demo](https://martini-psi.vercel.app/) | Digs up hidden-gem movies with Claude and Gemini |
 | 📰 **ChronoNews** *(building)* | One timeline for English and Tamil news |
 
 ## 📫 Let's talk
